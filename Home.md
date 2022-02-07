@@ -9,7 +9,7 @@
 
 # Sobre mí
 
-Me llamo Javier Gabari Úriz y estoy estudiando un Grado en Ingeniería en Sistemas Audiovisuales y Multimedia.  
+Me llamo Javier Gabari Úriz, soy de Pamplona y estoy estudiando un Grado en Ingeniería en Sistemas Audiovisuales y Multimedia en la URJC.  
 Experto en Markdown.
 
 # Equipo que utilizo
