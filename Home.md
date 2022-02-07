@@ -17,22 +17,3 @@ La página principal deberá incluir los siguientes elementos de Markdown:
 * Texto en negrita y en cursiva
 * Al menos una tabla
 * Carpeta wiki en cada práctica con las imágenes correspondientes
-
-
-
-
-
-
-
-
-
-Welcome to the LTAW-Practicas wiki!
-
-Texto para la wiki
-
-**Texto en negrita**
-
-**Más texto en negrita**
-
-Ejemplo imagen:
-![](https://github.com/jgabari/LTAW-Practicas/raw/main/P0/Ejercicio2-img1.gif)
