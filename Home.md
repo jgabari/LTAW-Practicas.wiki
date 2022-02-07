@@ -1,3 +1,6 @@
+![](https://github.com/jgabari/LTAW-Practicas/raw/main/P0/wiki/Portada.png)
+
+
 La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
