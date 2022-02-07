@@ -2,10 +2,10 @@
 
 # Índice
 
-* [Sobre mí](#Sobre)
-* [Equipo que utilizo](#Equipo)
-* [Enlaces de interés](#Enlaces)
-* [Licencia](#Licencia)
+* #### [Sobre mí](#Sobre)
+* #### [Equipo que utilizo](#Equipo)
+* #### [Enlaces de interés](#Enlaces)
+* #### [Licencia](#Licencia)
 
 # Sobre mí
 
@@ -15,7 +15,7 @@ Experto en Markdown.
 
 # Equipo que utilizo
 
-Portátil Asus
+Portátil Asus con Windows 10.
 
 # Enlaces de interés
 
