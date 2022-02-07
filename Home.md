@@ -1,5 +1,31 @@
 ![](https://github.com/jgabari/LTAW-Practicas/raw/main/P0/wiki/Portada.png)
 
+# Índice
+
+* [Sobre mí](#Sobre)
+* [Equipo que utilizo](#Equipo)
+* [Enlaces de interés](#Enlaces)
+* [Licencia](#Licencia)
+
+# Sobre mí
+
+Me llamo Javier Gabari Úriz y estoy estudiando un Grado en Ingeniería en Sistemas Audiovisuales y Multimedia.  
+Experto en Markdown.
+
+# Equipo que utilizo
+
+Portátil Asus
+
+# Enlaces de interés
+
+* [Mi perfil de Github](https://github.com/jgabari)
+* [Mi repositorio de las prácticas de LTAW](https://github.com/jgabari/LTAW-Practicas)
+
+# Licencia
+
+
+
+
 
 La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
 
