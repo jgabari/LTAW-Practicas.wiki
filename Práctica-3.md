@@ -1,1 +1,1 @@
-wiki de la página 3
+wiki de la práctica 3
