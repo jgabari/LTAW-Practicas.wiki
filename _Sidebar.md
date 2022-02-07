@@ -1,4 +1,4 @@
-* Página principal
+* [Página principal](https://github.com/jgabari/LTAW-Practicas/wiki)
 # PRÁCTICAS
 * Práctica 0
 * Práctica 1
