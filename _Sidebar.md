@@ -1,4 +1,5 @@
-# Panel de ejemplo
+* Página principal
+# PRÁCTICAS
 * Práctica 0
 * Práctica 1
 * Práctica 2
