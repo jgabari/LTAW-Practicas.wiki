@@ -358,6 +358,10 @@ Si el usuario introducido ya estaba registrado en la base de datos, te da la bie
 
 ![](https://github.com/jgabari/LTAW-Practicas/raw/main/P2/wiki/bienvenida.jpg)
 
+Tras loguearse y volver a la página principal, donde antes aparecía el botón de login ahora aparece el nombre de usuario con el que se ha iniciado sesión y si se le clica aparece un aviso de que ya está logueado.
+
+![](https://github.com/jgabari/LTAW-Practicas/raw/main/P2/wiki/yalogueado.jpg)
+
 Volviendo a la página de inicio, si se clica en FINALIZAR COMPRA, aparece otra página con una lista de los productos que hay en el carrito y un formulario para introducir la dirección de envío y el número de tarjeta.
 
 ![](https://github.com/jgabari/LTAW-Practicas/raw/main/P2/wiki/finalizar_compra.jpg)
