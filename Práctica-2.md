@@ -3,7 +3,10 @@
 # Práctica 2: Interacción cliente-servidor
 
 ## Índice
-
+* [Documentación técnica](#documentación-técnica)
+  - [Front-End](#front-end)
+  - [Back-End](#back-end)
+* [Manual de Usuario](#manual-de-usuario)
 
 ## Documentación técnica
 La **Práctica 2** consiste en una ampliación de la anterior, esta vez con páginas dinámicas, bases de datos y otras mejoras respecto a la Práctica 1.
@@ -339,26 +342,32 @@ En este bloque se realiza la petición al servidor en función de lo que escriba
 
 ## Manual de usuario
 Esta práctica simula una tienda online de productos, en este caso de los discos del artista 'Bad Bunny'.
-### Página principal
+
 ![](https://github.com/jgabari/LTAW-Practicas/raw/main/P2/wiki/pagina_principal.jpg)
 
 La página principal contiene las carátulas y los nombres de los tres discos que se "venden" en la parte central y las opciones para loguearse, finalizar la compra o buscar un producto en la parte superior.
 Al clicar en cualquiera de los nombres o de las imágenes de los productos te lleva a la página de dicho producto, donde hay algo de información y opciones para añadirlo al carrito (todas las veces que se quiera) o volver a la página principal.
+
 ![](https://github.com/jgabari/LTAW-Practicas/raw/main/P2/wiki/pagina_producto.jpg)
 
 Si clicas en la opción de LOGIN te lleva a una página con un formulario para introducir el nombre de usuario.
+
 ![](https://github.com/jgabari/LTAW-Practicas/raw/main/P2/wiki/login.jpg)
 
 Si el usuario introducido ya estaba registrado en la base de datos, te da la bienvenida.
+
 ![](https://github.com/jgabari/LTAW-Practicas/raw/main/P2/wiki/bienvenida.jpg)
 
 Volviendo a la página de inicio, si se clica en FINALIZAR COMPRA, aparece otra página con una lista de los productos que hay en el carrito y un formulario para introducir la dirección de envío y el número de tarjeta.
+
 ![](https://github.com/jgabari/LTAW-Practicas/raw/main/P2/wiki/finalizar_compra.jpg)
 
 Al clicar en Enviar, aparece otra página que le avisa de que la compra ha sido realizada.
+
 ![](https://github.com/jgabari/LTAW-Practicas/raw/main/P2/wiki/compra_realizada.jpg)
 
 También en la página principal, se puede buscar un producto escribiéndolo en la barra de búsqueda de la parte superior. Al escribir 3 caracteres que coincidan con los 3 primeros caracteres del nombre de algún producto, la página te mostrará dichos productos debajo de la barra de búsqueda.
+
 ![](https://github.com/jgabari/LTAW-Practicas/raw/main/P2/wiki/busqueda.jpg)
 
 
