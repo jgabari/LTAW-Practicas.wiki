@@ -117,10 +117,11 @@ msg_entry.onchange = () => {
 ```
 
 ## Manual de usuario
-Al entrar a la aplicación, lo único que tiene que hacer el cliente es en la barra de texto que está en la parte inferior. Los mensajes que envíe los leerán todos los usuarios. También se pueden usar comandos, concretamente: 
+Al entrar a la aplicación, lo único que tiene que hacer el cliente es en la barra de texto que está en la parte inferior. Los mensajes que envíe los leerán todos los usuarios. Los mensajes del servidor salen en rojo y los de otros usuarios en verde. También se pueden usar comandos, concretamente: 
 * /help: muestra una list como esta con todos los comandos.
 * /list: muestra el número de usuarios que hay conectados en ese momento.
 * /hello: el servidor devuelve el saludo.
 * /date: muestra fecha y hora.
+
 ![](https://github.com/jgabari/LTAW-Practicas/raw/main/P3/wiki/chat.jpg)
 
