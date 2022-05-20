@@ -122,6 +122,7 @@ Al entrar a la aplicación, lo único que tiene que hacer el cliente es en la ba
 * /list: muestra el número de usuarios que hay conectados en ese momento.
 * /hello: el servidor devuelve el saludo.
 * /date: muestra fecha y hora.
+En cuanto a la estética, se ha intentado que parezca una terminal 'vintage'.
 
 ![](https://github.com/jgabari/LTAW-Practicas/raw/main/P3/wiki/chat.jpg)
 
