@@ -149,8 +149,19 @@ electron.ipcRenderer.on('message', (event, message) => {
 ```
 El cliente no se ha modificado.
 ### Mejoras
-*Se ha añadido el código qr de la url del cliente con el paquete qrcode, introduciéndolo al html en un canvas.
-*Se ha empaquetado la app como ejecutable portable para Windows con el paquete electron-builder.
+* Se ha añadido el **código qr** de la url del cliente con el paquete **qrcode**, introduciéndolo al html en un canvas.
+* Se ha **empaquetado** la app como ejecutable portable para Windows con el paquete **electron-builder**.
 
 
 ## Manual de usuario
+Se accede a la app con el comando npm start o con el ejecutable portable.
+Una vez en la página principal, en la parte izquierda se observa la información de:
+* Versión de node
+* Versión de Electron
+* Versión de Chrome
+* Número de usuarios conectados
+* URL a la que se deben conectar los clientes para chatear
+* QR correspondiente a la URL anterior
+En la parte derecha está el botón de test, que sirve para mandar un mensaje de prueba a todos los usuarios, y los mensajes de los clientes.
+
+![](https://github.com/jgabari/LTAW-Practicas/raw/main/P4/wiki/principal.jpg)
