@@ -4,6 +4,7 @@
 
 ## Índice
 * [Documentación técnica](#documentación-técnica)
+  - [Mejoras](#mejoras)
 * [Manual de Usuario](#manual-de-usuario)
 
 ## Documentación técnica
